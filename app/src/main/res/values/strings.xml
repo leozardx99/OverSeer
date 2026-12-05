@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OverSeer</string>
+    <string name="notification_listener_label">OverSeer Notification History</string>
+    <string name="tracking_channel_name">OverSeer Live Status</string>
+    <string name="tracking_channel_desc">Menampilkan status pelacakan lokasi dan sesi aktif OverSeer</string>
+    <string name="tracking_notif_title">OverSeer Aktif</string>
+    <string name="tracking_notif_text">Sinkronisasi lokasi dan riwayat notifikasi sedang berjalan</string>
+</resources>

@@ -24,11 +24,12 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Install Gradle
+      - name: Install Gradle 8.7
         run: |
-          sudo apt-get update
-          sudo apt-get install -y gradle
-          gradle -v
+          curl -fsSL https://services.gradle.org/distributions/gradle-8.7-bin.zip -o gradle.zip
+          unzip -q gradle.zip -d /opt/gradle
+          echo "/opt/gradle/gradle-8.7/bin" >> $GITHUB_PATH
+          /opt/gradle/gradle-8.7/bin/gradle -v
 
       - name: Build Debug APK
         run: gradle :app:assembleDebug --no-daemon

@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.OverSeer" parent="android:Theme.Material.NoActionBar" />
+</resources>
